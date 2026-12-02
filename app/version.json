@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.8",
-  "versionCode": 9,
-  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.0.8.apk",
-  "notes": "Update link is now built into the app — just tap Check for Update. Includes the Template Gallery fix."
+  "versionName": "1.1.0",
+  "versionCode": 11,
+  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.1.0.apk",
+  "notes": "New design: blue gradient header, grouped Settings (Business Profile / Invoice Settings / App Settings), 22 invoice templates + change template per invoice, global Search & Reports at the top, change invoice status from the list, full English language fix, faster performance."
 }
