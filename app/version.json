@@ -1,10 +1,6 @@
 {
-  "versionName": "1.1.1",
-  "versionCode": 12,
-  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.1.1.apk",
-  "notes": "Share / Export inside every invoice & estimate: PDF, PNG, JPG and DOC (Word) files. New polite Dues Reminder Card image for clients with outstanding balances. Plus the v1.1.0 design, 22 templates, global Search & Reports and list status change."
+  "versionName": "1.1.6",
+  "versionCode": 17,
+  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.1.6.apk",
+  "notes": "Contacts fix: Pick from Phone Contacts now opens your phone's contact list directly — no permission needed, the name and number fill in automatically. Also includes: 12 new Envato-style templates (34 total), 8 premium HVAC letterheads, paged setup wizard, visible backup status on Home, clean PDF page breaks, big INVOICE/ESTIMATE titles, A4 print."
 }
-
-
-
-
