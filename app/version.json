@@ -1,6 +1,6 @@
 {
-  "versionName": "1.1.6",
-  "versionCode": 17,
-  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.1.6.apk",
-  "notes": "Contacts fix: Pick from Phone Contacts now opens your phone's contact list directly — no permission needed, the name and number fill in automatically. Also includes: 12 new Envato-style templates (34 total), 8 premium HVAC letterheads, paged setup wizard, visible backup status on Home, clean PDF page breaks, big INVOICE/ESTIMATE titles, A4 print."
+  "versionName": "1.1.7",
+  "versionCode": 18,
+  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.1.7.apk",
+  "notes": "Five fixes: (1) Add Client steps now slide page by page like the setup wizard. (2) Dues Reminder card shares WITH its message text on WhatsApp (the text is also copied as a backup). (3) Word export is now a real .docx file that opens properly. (4) Five brand-new template layouts (39 total): Right Rail, Banner Statement, Classic Ledger, Stacked Cards, Compact Receipt. (5) Your chosen letterhead now prints on every invoice, estimate and PDF, like real letterhead paper."
 }
