@@ -1,6 +1,6 @@
 {
-  "versionName": "1.2.0",
-  "versionCode": 19,
-  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.2.0.apk",
-  "notes": "SubTotal-level upgrade: (1) True Google Drive sync - phone and laptop share one data, auto push/pull with Sync Now. (2) Payment QR (JazzCash/EasyPaisa/Bank IBAN) printed on invoices. (3) Partial payments with notes + delete payment. (4) PAID / PARTIAL stamp on invoice paper. (5) Recurring invoices (weekly/monthly) auto-generate when due."
+  "versionName": "1.2.1",
+  "versionCode": 20,
+  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.2.1.apk",
+  "notes": "41 premium invoice templates (Minimal + Colourful, Canva/Envato style), template delete option, Clients profile with paid/overdue/partial colours, professional Services & Rates, computer-mobile Drive sync."
 }
