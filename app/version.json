@@ -1,6 +1,6 @@
 {
-  "versionName": "1.1.7",
-  "versionCode": 18,
-  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.1.7.apk",
-  "notes": "Five fixes: (1) Add Client steps now slide page by page like the setup wizard. (2) Dues Reminder card shares WITH its message text on WhatsApp (the text is also copied as a backup). (3) Word export is now a real .docx file that opens properly. (4) Five brand-new template layouts (39 total): Right Rail, Banner Statement, Classic Ledger, Stacked Cards, Compact Receipt. (5) Your chosen letterhead now prints on every invoice, estimate and PDF, like real letterhead paper."
+  "versionName": "1.2.0",
+  "versionCode": 19,
+  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.2.0.apk",
+  "notes": "SubTotal-level upgrade: (1) True Google Drive sync - phone and laptop share one data, auto push/pull with Sync Now. (2) Payment QR (JazzCash/EasyPaisa/Bank IBAN) printed on invoices. (3) Partial payments with notes + delete payment. (4) PAID / PARTIAL stamp on invoice paper. (5) Recurring invoices (weekly/monthly) auto-generate when due."
 }
