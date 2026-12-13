@@ -1,6 +1,6 @@
 {
-  "versionName": "1.2.1",
-  "versionCode": 20,
-  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.2.1.apk",
-  "notes": "41 premium invoice templates (Minimal + Colourful, Canva/Envato style), template delete option, Clients profile with paid/overdue/partial colours, professional Services & Rates, computer-mobile Drive sync."
+  "versionName": "1.2.2",
+  "versionCode": 21,
+  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.2.2.apk",
+  "notes": "Unified dues reminder: WhatsApp card+text direct to client chat, SMS text direct to client number."
 }
