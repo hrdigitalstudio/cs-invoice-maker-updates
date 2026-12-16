@@ -1,6 +1,6 @@
 {
-  "versionName": "1.2.2",
-  "versionCode": 21,
-  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.2.2.apk",
-  "notes": "Unified dues reminder: WhatsApp card+text direct to client chat, SMS text direct to client number."
+  "versionName": "1.3.0",
+  "versionCode": 22,
+  "apkUrl": "https://raw.githubusercontent.com/hrdigitalstudio/cs-invoice-maker-updates/main/app/CS-Invoice-Maker-v1.3.0.apk",
+  "notes": "Full feature parity: shipping charge, drawn signature, photo attachments, expenses/profit, reports charts, period CSV export."
 }
